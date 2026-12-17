@@ -10,6 +10,7 @@ shellcheck = "0.12.0"
 # cargo-mutants publishes prebuilt binaries for x86_64 Linux and Intel macOS only; arm64 hosts compile it.
 "github:sourcefrog/cargo-mutants" = { version = "27.1.0", os = ["linux/x64", "macos/x64"] }
 "cargo:cargo-mutants" = { version = "27.1.0", os = ["linux/arm64", "macos/arm64"] }
+rust = "1.100.1"
 
 # Every task that runs Rust or the engine sets AEL_NO_DAEMON=1 on its own env. It is deliberately
 # not global: a global value would also disable the daemon for an interactive `ael` in this repo.
